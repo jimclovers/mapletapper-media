@@ -65,3 +65,9 @@ Last slide of every carousel / last 5-8 s of every video. Warm invitation, not a
 ## Never crop products (Jim, Nov 14 2026)
 Every product photo (kits, bottles with gold caps, spiles, books, gift card) must show the WHOLE product on every slide, cover and pin. Use object-fit: contain (or a box sized to the photo), never object-fit: cover or a zoomed crop on a product image. Before scheduling, open every rendered slide and check that no product, bottle top or kit piece is cut off at any edge. Scenery photos (trees, snow, bark) may still be cropped.
 Known bad (already published, can't be swapped on Instagram): gift04 Ultimate cover (kit cut off), gift05 stocking stuffers cover (bottle tops cut off).
+
+## Slide image rule (Jim, Nov 26 2026)
+1. A picture on EVERY page. No text-only pages or slides, on any channel: fun-fact cards, how-to steps, gear lists, "at a glance", "your turn" pages, Reel covers, TikTok slides, YouTube Shorts, Pinterest pins. Every page needs a visual, even a small one: a real photo, a graphic, a chart, an illustration from our maple books, or an AI sketch.
+2. Real MapleTapper photos first (taps, tubing, buckets, trees, sap, boiling, syrup, kids tapping). Book illustrations next. AI sketches only to fill a gap. A small round photo in a corner counts when the page is mostly text.
+3. Before any post goes out, check every page has an image. Fix text-only pages in posts already scheduled or in drafts.
+4. Usual rules still apply to every image: no dates, no hidden location data, blur the main house only, existing AI-label rule, never crop products, no drawn leaves for leaf ID.
