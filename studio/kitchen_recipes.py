@@ -134,3 +134,40 @@ RECIPES.update({
     tip="Watch the last few minutes. Maple sugar goes from golden to scorched fast.",
     cta_q="Who would you give a bag of these to?"),
 })
+
+# December sweets (Dec 3-6 2026). Maple cream temps: Cornell Maple Program (22-25 F above water's boiling point; stir between 45 and 70 F)
+# and America's Test Kitchen / Food52 (235 F when water boils at 212 F). Own wording.
+RECIPES.update({
+"13": dict(
+    no="No. 13", art="k13_popcorn.jpg", title="Maple Kettle Popcorn", kicker="Movie night snack", time="25 minutes", serves="About 10 cups",
+    blurb="Crunchy popcorn with a thin, glossy maple coat. Make a big bowl for a holiday movie, or bag it up for friends.",
+    ingredients=[("10 cups", "popped popcorn (about ½ cup kernels)"), ("⅓ cup", "pure maple syrup"), ("2 tbsp", "butter"),
+                 ("¼ tsp", "salt")],
+    steps=["Heat the oven to 300°F and line a big baking sheet with parchment. Spread out the popcorn and pick out any unpopped kernels.",
+           "Simmer the butter and maple syrup in a small pot for 2 minutes. Stir in the salt.",
+           "Drizzle it over the popcorn and toss with a spatula until it’s lightly coated.",
+           "Bake 15 to 20 minutes, stirring every 5 minutes, until dry and glossy. It crisps as it cools."],
+    tip="A grown-up pours the hot syrup. Kids are great at tossing and stirring.",
+    cta_q="What movie are you watching with this?"),
+"14": dict(
+    no="No. 14", art="k14_cookies.jpg", title="Soft Maple Sugar Cookies", kicker="For the cookie tin", time="1½ hours (with chilling)", serves="About 2 dozen",
+    blurb="Soft, chewy cookies with crackly sugar tops and real maple flavor. A sweet addition to any cookie exchange.",
+    ingredients=[("2¼ cups", "all-purpose flour"), ("1 tsp", "baking soda + ½ tsp salt"), ("½ cup", "butter, softened"),
+                 ("½ cup", "sugar, plus more for rolling"), ("½ cup", "pure maple syrup"), ("1", "egg"), ("1 tsp", "vanilla extract")],
+    steps=["Whisk the flour, baking soda and salt in a bowl.",
+           "Beat the butter and sugar until fluffy. Beat in the maple syrup, egg and vanilla, then stir in the flour mix.",
+           "Chill the soft dough for 1 hour. Heat the oven to 350°F and line baking sheets.",
+           "Roll tablespoons of dough into balls, roll them in sugar and bake 9 to 11 minutes, until the edges just set. Cool on a rack."],
+    tip="Pull them while the centers still look soft. They firm up as they cool.",
+    cta_q="What’s always in your holiday cookie tin?"),
+"15": dict(
+    no="No. 15", art="k15_maplecream.jpg", title="Maple Cream", kicker="One ingredient, pure magic", time="About 1 hour", serves="About 1 cup",
+    blurb="Just maple syrup, heated, cooled and stirred until it turns into a thick, pale spread. Perfect on toast, and a lovely jar to give.",
+    ingredients=[("2 cups", "pure maple syrup"), ("", "a candy thermometer"), ("", "a big bowl of ice water"), ("", "a wooden spoon or a stand mixer")],
+    steps=["Test your thermometer in boiling water and add 23°F. That’s your target (235°F at 212°F).",
+           "Boil the syrup in a deep pan, without stirring, to your target. It foams up!",
+           "Set the pan in the ice water. Don’t stir or move it until it cools to about 70°F.",
+           "Stir steadily until pale, thick and creamy, 15 to 30 minutes. Jar it and refrigerate."],
+    tip="Grown-ups only for the boiling: hot syrup burns. Kids can take a turn stirring once it’s cool.",
+    cta_q="Toast, pancakes or a spoon straight from the jar?"),
+})
