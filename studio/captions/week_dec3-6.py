@@ -20,7 +20,7 @@ That's why sugar maples are the favorite: sweeter sap means less boiling. A grea
 
 Sources: UNH Extension, Ohio State University, University of Kentucky.
 
-Your turn: how many gallons would 1% sap need? 👇
+Your guess: is your maple 1%, 2% or 3% sweet? 👇
 
 13 weeks to sap season!"""),
 "almanac26": dict(date="2026-12-04", time="10:00", lead="Learn more", tags="#maplesyrup #mapletapping #mapletapper #treeidentification #naturestudy", body="""How do you find a maple when the leaves are gone? 🌳🔍

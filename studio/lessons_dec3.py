@@ -101,7 +101,7 @@ def a25():
         body("Sugar maple sap usually runs about 2% sugar, sometimes more. Red and silver maples are often lower, so you need more sap for the same syrup.",
              34, M, "p1"),
         SP,
-        your_turn("Guess: how many gallons of sap for 1% sap?")])
+        your_turn("Guess: is your maple 1%, 2% or 3% sweet?")])
     s4 = card("The Rule of 86 is just the start.", 1080, 1350)
     return [s1, s2, s3, s4]
 
