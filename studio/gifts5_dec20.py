@@ -1,5 +1,5 @@
 """Last-call gift post Sun Dec 20 2026 (gift26). Order-by date Dec 21 (Jim). Prices checked in Shopify Dec 5:
-Kit + Book $39.97 (book is NOT in the $34.97 kit), Kid's Kit $39.97, Deluxe Kit + Book $69.96, gift cards from $10.
+Kit + Book $39.97 (book is NOT in the $34.97 kit), Kid's Kit $39.97, Deluxe Kit + Book $69.96, gift cards from $25 (checked Dec 20).
 Product photos shown whole. No discounts or coupons."""
 import os
 import sys
@@ -21,7 +21,7 @@ POSTS = [
                                   right_tag="Order by Dec 21"),
       kicker="Last-minute gift ideas", head="Under the tree now, tapping in February", photo="kids_kit_flatlay.jpg",
       items=["Kit + Book, 10 taps: $39.97", "Kid’s Kit, 5 taps: $39.97",
-             "Deluxe Kit + Book, 20 taps: $69.96", "Gift cards from $10, sent by email"],
+             "Deluxe Kit + Book, 20 taps: $69.96", "Gift cards from $25, sent by email"],
       price="Kits from $34.97", q="Who on your list has a maple tree?", close="One gift is just the start."),
 ]
 
