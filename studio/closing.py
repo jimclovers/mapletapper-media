@@ -29,19 +29,20 @@ def card(topic, w=1080, h=1920, find=FIND, who=WHO):
     reel = h > 1500
     photo_h = 560 if reel else 360
     s = 1.0 if reel else 0.9
+    side = 70 if reel else 110  # posts: keep text 100+ px from the sides (Facebook/IG grid crops)
     logo = uri(os.path.join(ROOT, "assets", "logo.png"), "image/png")
     return (
         f'<div data-root style="position: relative; width: {w}px; height: {h}px; overflow: hidden; background: {CR}; font-family: {DISPLAY}">'
         f'<img src="{uri(PHOTO)}" alt="Blue tubing running from maple taps into jugs in the snow" '
         f'style="position: absolute; left: 0; top: 0; width: {w}px; height: {photo_h}px; object-fit: cover; object-position: 50% 30%">'
         f'<div style="position: absolute; left: 0; right: 0; top: {photo_h - 6}px; height: 12px; background: {G}"></div>'
-        f'<div style="position: absolute; left: 70px; right: 70px; top: {photo_h + int(48 * s)}px; display: flex; flex-direction: column; gap: {int(26 * s)}px">'
+        f'<div style="position: absolute; left: {side}px; right: {side}px; top: {photo_h + int(48 * s)}px; display: flex; flex-direction: column; gap: {int(26 * s)}px">'
         f'<h1 data-chk="topic" style="margin: 0; font-weight: 800; font-size: {int(84 * s)}px; line-height: .98; letter-spacing: -.02em; color: {M}">{topic}</h1>'
         f'<p data-chk="find" style="margin: 0; font-weight: 600; font-size: {int(44 * s)}px; line-height: 1.22; color: {M}">{find}</p>'
         f'<p data-chk="who" style="margin: 0; font-weight: 700; font-size: {int(44 * s)}px; line-height: 1.22; color: {C["red"]}">{who}</p>'
         f'<p data-chk="we" style="margin: {int(6 * s)}px 0 0; padding-top: {int(22 * s)}px; border-top: 3px solid rgba(122,30,26,.2); font-weight: 500; font-style: italic; '
         f'font-size: {int(38 * s)}px; line-height: 1.25; color: {M}">{WE}</p></div>'
-        f'<div data-chk="brand" style="position: absolute; left: 70px; right: 70px; bottom: {310 if reel else 70}px; display: flex; align-items: center; '
+        f'<div data-chk="brand" style="position: absolute; left: {side}px; right: {side}px; bottom: {310 if reel else 70}px; display: flex; align-items: center; '
         f'justify-content: center; gap: {int(36 * s)}px">'
         f'<img src="{logo}" alt="MapleTapper logo" style="width: {int(260 * s)}px; display: block">'
         f'<div><div style="font-family: {DISPLAY}; font-weight: 800; font-size: {int(74 * s)}px; letter-spacing: -.01em; color: {M}">mapletapper.com</div>'

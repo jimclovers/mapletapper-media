@@ -334,7 +334,7 @@ def root(bg, inner, color):
     )
 
 
-def column(inner, pad="72px 72px 64px", gap=28):
+def column(inner, pad="72px 110px 64px", gap=28):
     return (
         f'<div style="position: relative; z-index: 1; box-sizing: border-box; width: {W}px; height: {H}px; padding: {pad}; '
         f'display: flex; flex-direction: column; gap: {gap}px">{inner}</div>'

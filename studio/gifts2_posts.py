@@ -39,7 +39,7 @@ POSTS = [
 def mid(p):
     pic = ""
     if p["photo"]:
-        pic = (f'<div data-chk="pic" style="height: 350px; border-radius: 28px; background: #fff; flex: none; overflow: hidden">'
+        pic = (f'<div data-chk="pic" style="height: 290px; border-radius: 28px; background: #fff; flex: none; overflow: hidden">'
                f'<img src="{data_uri(PR(p["photo"]))}" alt="" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>')
     fs = 38 if p["photo"] else 46
     items = "".join(
@@ -52,7 +52,7 @@ def mid(p):
     cta = (f'<div data-chk="cta" style="background: {PINE}; color: {SNOW}; border-radius: 28px; padding: 22px 30px">'
            f'<div style="font-family: {TYPE}; font-size: 24px; letter-spacing: .06em; text-transform: uppercase; color: {G}">Your turn · comment below</div>'
            f'<div style="font-family: {DISPLAY}; font-weight: 800; font-size: 38px; line-height: 1.1; margin-top: 6px">{p["q"]}</div></div>')
-    inner = (kicker_row(p["kicker"], "2 / 3", M) + headline(p["head"], 88, M) + pic
+    inner = (kicker_row(p["kicker"], "2 / 3", M) + headline(p["head"], 78, M) + pic
              + f'<div data-chk="items" style="display: flex; flex-direction: column; gap: {20 if p['photo'] else 30}px">{items}</div>'
              + '<div style="flex-grow: 1"></div>' + price + cta + footer_row(M, swipe(M)))
     return root(CR, column(inner, gap=26), M)

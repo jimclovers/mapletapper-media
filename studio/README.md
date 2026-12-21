@@ -71,3 +71,9 @@ Known bad (already published, can't be swapped on Instagram): gift04 Ultimate co
 2. Real MapleTapper photos first (taps, tubing, buckets, trees, sap, boiling, syrup, kids tapping). Book illustrations next. AI sketches only to fill a gap. A small round photo in a corner counts when the page is mostly text.
 3. Before any post goes out, check every page has an image. Fix text-only pages in posts already scheduled or in drafts.
 4. Usual rules still apply to every image: no dates, no hidden location data, blur the main house only, existing AI-label rule, never crop products, no drawn leaves for leaf ID.
+
+## Safe zone + feed preview check (Jim, Dec 21 2026) - every post, before scheduling
+Facebook shows multi-photo posts as a grid that trims each 1080x1350 slide (about 90 px off each side in the 3-photo layout; the small tiles in the 4-photo layout also lose the top and bottom). The Instagram profile grid trims about 34 px off each side of the cover. The Dec 20 "Last call" post went out with its first and last letters cut off on Facebook because text sat 56 px from the edge.
+1. Keep every line of text, tag, pill and the logo at least 110 px in from the left and right edges (build.column pads 110 px; covers use left/right 110px). Photos and color blocks may still run to the edge.
+2. render.js fails any slide with text or the logo inside 100 px of a side ("SAFEZONE ..."). Fix every SAFEZONE, OUTSIDE and OVERLAP line before exporting.
+3. Run `python3 studio/tools/feed_preview.py preview.png posts/<post>/<post>-1.jpg ...` for each post and open the PNG. It shows the Facebook grid, the Instagram grid tile and each full slide with the safe-zone lines. Nothing may be cut in the Facebook big tile or the 2:3 tiles. Do this before uploading to Metricool, and include the previews when sending Jim the weekly preview.

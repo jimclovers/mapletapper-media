@@ -56,7 +56,7 @@ def pill(text, bg, fg, size=26):
 
 
 def top_pills(no, color_bg=CR, color_fg=M):
-    return (f'<div data-chk="pills" style="position: absolute; left: 56px; top: 60px; display: flex; gap: 12px; z-index: 4">'
+    return (f'<div data-chk="pills" style="position: absolute; left: 110px; right: 110px; top: 60px; display: flex; flex-wrap: wrap; gap: 12px; z-index: 4">'
             f'{pill(f"Sugarmaker’s Almanac · No. {no}", color_bg, color_fg)}{pill(f"{WEEKS} weeks to sap season", G, M)}</div>')
 
 
@@ -112,13 +112,13 @@ def full_photo_cover(no, src, alt, pos, label_small, title, title_size=96, botto
     shade = ('<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 760px; '
              'background: linear-gradient(to top, rgba(15,10,5,.85), rgba(15,10,5,0))"></div>')
     if bottom_title:
-        words = (f'<div style="position: absolute; left: 56px; right: 56px; bottom: 210px">'
+        words = (f'<div style="position: absolute; left: 110px; right: 110px; bottom: 210px">'
                  f'<div style="margin-bottom: 18px">{tag(label_small, "rgba(255,255,255,.92)", M, 28)}</div>'
                  + headline(title, title_size, "#FFFFFF", chk="title", extra="; text-shadow: 0 3px 16px rgba(0,0,0,.45)") + '</div>')
     else:
         shade = ('<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 260px; '
                  'background: linear-gradient(to top, rgba(0,0,0,.5), rgba(0,0,0,0))"></div>')
-        words = (f'<div data-chk="title" style="position: absolute; left: 56px; top: 150px; max-width: 760px; background: {CR}; '
+        words = (f'<div data-chk="title" style="position: absolute; left: 110px; top: 150px; max-width: 760px; background: {CR}; '
                  f'border-radius: 26px; padding: 24px 34px 30px; box-shadow: 0 8px 24px rgba(0,0,0,.25); transform: rotate(-1.5deg)">'
                  f'<div style="font-family: {TYPE}; font-size: 28px; letter-spacing: .06em; text-transform: uppercase; color: {R}">{label_small}</div>'
                  f'<div style="font-family: {DISPLAY}; font-weight: 800; font-size: {title_size}px; line-height: .95; letter-spacing: -.02em; '
@@ -199,13 +199,13 @@ def a12():
 def a13():
     ruler = "".join(f'<rect x="{i * 40}" y="0" width="4" height="{40 if i % 3 == 0 else 22}" fill="{NAVY}"></rect>' for i in range(24))
     s1 = rootdiv(SKY, (
-        f'<div style="position: absolute; left: 56px; top: 60px; display: flex; gap: 12px">{tag("Kids corner", G, NAVY, 32, "; font-weight: 700")}'
+        f'<div style="position: absolute; left: 110px; top: 60px; display: flex; gap: 12px">{tag("Kids corner", G, NAVY, 32, "; font-weight: 700")}'
         f'{pill(f"{WEEKS} weeks to sap season", "#FFFFFF", NAVY)}</div>'
-        f'<div style="position: absolute; left: 56px; top: 150px; width: 960px">' + headline("Measure a<br>maple leaf", 118, NAVY, chk="title") + '</div>'
-        f'<svg aria-hidden="true" style="position: absolute; left: 56px; top: 560px" width="300" height="40" viewBox="0 0 960 40">{ruler}</svg>'
-        f'<div data-chk="sub" style="position: absolute; left: 56px; top: 630px; width: 400px; font-family: {DISPLAY}; font-weight: 700; '
+        f'<div style="position: absolute; left: 110px; top: 150px; width: 960px">' + headline("Measure a<br>maple leaf", 118, NAVY, chk="title") + '</div>'
+        f'<svg aria-hidden="true" style="position: absolute; left: 110px; top: 560px" width="300" height="40" viewBox="0 0 960 40">{ruler}</svg>'
+        f'<div data-chk="sub" style="position: absolute; left: 110px; top: 630px; width: 400px; font-family: {DISPLAY}; font-weight: 700; '
         f'font-size: 42px; line-height: 1.15; color: {NAVY}">Grab a tape measure and a leaf!</div>'
-        f'<div style="position: absolute; right: 56px; top: 400px; width: 480px; height: 740px; border-radius: 40px; overflow: hidden; '
+        f'<div style="position: absolute; right: 110px; top: 400px; width: 480px; height: 740px; border-radius: 40px; overflow: hidden; '
         f'border: 14px solid #FFFFFF; box-shadow: 0 14px 40px rgba(0,0,0,.25); background: #8a8a88">'
         + img(LEN, "A green maple leaf next to a yellow tape measure", "50% 40%") + '</div>'
         + handle(NAVY) + logo_badge(bg="#FFFFFF", bottom=40, size=130)))
@@ -266,13 +266,13 @@ def a14():
 # ================================================================ No. 15 Big crown, sweeter sap (Fri Nov 20)
 def a15():
     s1 = rootdiv(SNOW, (
-        f'<div style="position: absolute; left: 56px; top: 60px; display: flex; gap: 12px">{tag("Tapping tip", R, "#FFFFFF", 30)}'
+        f'<div style="position: absolute; left: 110px; top: 60px; display: flex; gap: 12px">{tag("Tapping tip", R, "#FFFFFF", 30)}'
         f'{pill(f"Almanac · No. 15 · {WEEKS} weeks to sap", G, M)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 150px">' + headline(f'Big crown,<br><span style="color: {R}">sweeter sap.</span>', 124, PINE, chk="title") + '</div>'
-        f'<div style="position: absolute; left: 56px; top: 470px; width: 560px; height: 720px; border-radius: 34px; overflow: hidden; '
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 150px">' + headline(f'Big crown,<br><span style="color: {R}">sweeter sap.</span>', 124, PINE, chk="title") + '</div>'
+        f'<div style="position: absolute; left: 110px; top: 470px; width: 560px; height: 720px; border-radius: 34px; overflow: hidden; '
         f'border: 12px solid #FFFFFF; box-shadow: 0 12px 34px rgba(0,0,0,.22); transform: rotate(-2deg)">'
         + img(TREE_TALL, "A lone maple with a wide, full crown on a lawn", "50% 50%") + '</div>'
-        f'<div style="position: absolute; right: 56px; top: 560px; width: 380px; height: 520px; border-radius: 30px; overflow: hidden; '
+        f'<div style="position: absolute; right: 110px; top: 560px; width: 380px; height: 520px; border-radius: 30px; overflow: hidden; '
         f'border: 12px solid #FFFFFF; box-shadow: 0 12px 34px rgba(0,0,0,.22); transform: rotate(3deg)">'
         + img(CROWDED, "Looking up at crowded trunks with small crowns", "50% 50%") + '</div>'
         + handle(PINE) + logo_badge(bg=CR, bottom=40, size=130)))
@@ -335,7 +335,7 @@ def a17():
                 f'font-size: 52px; line-height: 1; color: {M}">{title}</div></div>'
                 f'<div style="font-family: {DISPLAY}; font-weight: 500; font-size: 34px; line-height: 1.24; color: {M}">{text}</div>{extra}</div>')
         return rootdiv("#222", f'<div style="position: absolute; inset: 0">{img(src, alt, pos)}</div>'
-                       f'<div style="position: absolute; left: 56px; top: 56px">{tag(page, "rgba(255,245,222,.92)", M, 24)}</div>' + band)
+                       f'<div style="position: absolute; left: 110px; top: 56px">{tag(page, "rgba(255,245,222,.92)", M, 24)}</div>' + band)
     s2 = walk(TREE_TALL, "A lone maple with a big round crown", "50% 45%", 1, "Find the tree",
               "Maples growing in the open get big, round crowns, and big crowns mean sweeter sap.", "2 / 6")
     s3 = walk(PLATES, "Maple bark with plates lifting at the edges", "50% 50%", 2, "Read the bark",

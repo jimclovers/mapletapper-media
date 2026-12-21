@@ -75,7 +75,7 @@ def a29():
         SP])
     s3 = inner(G, M, "Warm day", "3 / 4", [
         headline(f'Thaw:<br><span style="color: {R}">the tree pushes.</span>', 96, M),
-        photo_box(JUG_BLUE, "Sap running through blue tubing into a milk jug at the base of a maple", 360, "50% 75%"),
+        photo_box(JUG_BLUE, "Sap running through blue tubing into a milk jug at the base of a maple", 250, "50% 75%"),
         rows([("The squeezed air pushes back", "Sap flows down the trunk and out your tap."),
               ("The recipe", "Nights below freezing, days in the 40s."),
               ("How long?", "Usually about 4 to 6 weeks, until the freezing nights stop.")], size=36, sub=29, gap=16),
@@ -88,13 +88,13 @@ def a29():
 # ---------------------------------------------------------------- Wed Dec 23: Almanac 30, sugar on snow
 def a30():
     s1 = rootdiv(SNOW, (
-        f'<div style="position: absolute; left: 56px; top: 60px; display: flex; gap: 12px">{tag("Winter break treat", R, "#FFFFFF", 30)}'
-        f'{pill(f"Almanac · No. 30 · {WEEKS} weeks to sap", "#FFFFFF", NAVY)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 150px">'
+        f'<div data-chk="pills" style="position: absolute; left: 110px; right: 110px; top: 60px; display: flex; flex-wrap: wrap; gap: 12px">{tag("Winter break treat", R, "#FFFFFF", 22)}'
+        f'{pill(f"Almanac · No. 30 · {WEEKS} weeks to sap", "#FFFFFF", NAVY, 21)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 150px">'
         + headline(f'Sugar<br><span style="color: {R}">on snow!</span>', 150, NAVY, chk="title") + '</div>'
-        f'<div data-chk="sub" style="position: absolute; left: 56px; right: 56px; top: 500px; font-family: {DISPLAY}; font-weight: 700; '
+        f'<div data-chk="sub" style="position: absolute; left: 110px; right: 110px; top: 500px; font-family: {DISPLAY}; font-weight: 700; '
         f'font-size: 44px; line-height: 1.15; color: {NAVY}">Hot maple syrup + clean snow = chewy maple taffy.</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 650px; height: 500px; border-radius: 34px; overflow: hidden; '
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 650px; height: 500px; border-radius: 34px; overflow: hidden; '
         f'border: 12px solid #FFFFFF; box-shadow: 0 12px 34px rgba(0,0,0,.16)">'
         + img(JUG, "A maple tap with tubing running into a jug in the snow", "50% 60%") + '</div>'
         + handle(NAVY) + logo_badge(bg="#FFFFFF", bottom=40, size=130)))
@@ -136,8 +136,8 @@ def xmas():
     s1 = rootdiv("#222", (
         f'<div style="position: absolute; inset: 0">{img(SNOW_JUGS, "Blue tubing from maple taps running into jugs in a snowy woods", "50% 45%")}</div>'
         '<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 860px; background: linear-gradient(to top, rgba(15,10,5,.88), rgba(15,10,5,0))"></div>'
-        f'<div style="position: absolute; left: 56px; top: 60px">{tag("From our family to yours", CR, M, 30)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; bottom: 230px">'
+        f'<div style="position: absolute; left: 110px; top: 60px">{tag("From our family to yours", CR, M, 30)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 110px; bottom: 230px">'
         + headline("Merry Christmas!", 150, "#FFFFFF", chk="title", extra="; text-shadow: 0 3px 16px rgba(0,0,0,.45)")
         + f'<div data-chk="sub" style="margin-top: 22px; font-family: {DISPLAY}; font-weight: 700; font-size: 46px; line-height: 1.15; color: {CR}">'
           f'Wishing you a warm house, a full table and a good maple tree out back.</div></div>'
@@ -148,11 +148,11 @@ def xmas():
 # ---------------------------------------------------------------- Sat Dec 26: Almanac 31, unwrapped a kit? start here
 def a31():
     s1 = rootdiv(G, (
-        f'<div style="position: absolute; left: 56px; top: 60px; display: flex; gap: 12px">{tag("New tapper?", PINE, "#FFFFFF", 30)}'
-        f'{pill(f"Almanac · No. 31 · {WEEKS} weeks to sap", CR, M)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 150px">'
+        f'<div data-chk="pills" style="position: absolute; left: 110px; right: 110px; top: 60px; display: flex; flex-wrap: wrap; gap: 12px">{tag("New tapper?", PINE, "#FFFFFF", 24)}'
+        f'{pill(f"Almanac · No. 31 · {WEEKS} weeks to sap", CR, M, 22)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 150px">'
         + headline(f'Unwrapped a kit?<br><span style="color: {R}">Start here.</span>', 112, M, chk="title") + '</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 470px; height: 680px; border-radius: 34px; background: #FFFFFF; '
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 470px; height: 680px; border-radius: 34px; background: #FFFFFF; '
         f'padding: 26px; box-sizing: border-box"><img src="{data_uri(PR("kit10_book.jpg"))}" '
         f'alt="Maple tapping kit with 10 taps, blue tubes, a filter and the Guide to Maple Tapping" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>'
         + handle(M) + logo_badge(bg=CR, bottom=40, size=130)))

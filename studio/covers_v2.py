@@ -23,7 +23,7 @@ JIM = "/home/claude/mt/jimphotos"
 BOOK = "/home/claude/mt/photos"
 
 
-def logo_badge(right=48, bottom=48, size=150, bg=CR, top=None):
+def logo_badge(right=110, bottom=48, size=150, bg=CR, top=None):
     pos = f"top: {top}px" if top is not None else f"bottom: {bottom}px"
     return (f'<div data-chk="logo" style="position: absolute; right: {right}px; {pos}; width: {size}px; height: {size}px; '
             f'border-radius: 50%; background: {bg}; display: flex; align-items: center; justify-content: center; z-index: 5; '
@@ -35,7 +35,7 @@ def tag(text, bg, fg, size=30, extra=""):
             f'letter-spacing: .06em; text-transform: uppercase; padding: 10px 22px; border-radius: 999px{extra}">{text}</span>')
 
 
-def handle(color, left=56, bottom=64):
+def handle(color, left=110, bottom=64):
     return (f'<div data-chk="handle" style="position: absolute; left: {left}px; bottom: {bottom}px; display: flex; align-items: center; gap: 10px; '
             f'font-family: {TYPE}; font-size: 28px; color: {color}; z-index: 4">{leaf_mark(color, 32)}@mapletapper</div>')
 
@@ -50,15 +50,15 @@ def kids07():
     ruler = "".join(
         f'<rect x="{i * 40}" y="0" width="4" height="{40 if i % 3 == 0 else 22}" fill="{NAVY}"></rect>' for i in range(24))
     inner = (
-        f'<div style="position: absolute; left: 56px; top: 64px">{tag("Kids corner", G, NAVY, 34, "; font-weight: 700")}</div>'
-        f'<div style="position: absolute; left: 56px; top: 150px; width: 640px">'
+        f'<div style="position: absolute; left: 110px; top: 64px">{tag("Kids corner", G, NAVY, 34, "; font-weight: 700")}</div>'
+        f'<div style="position: absolute; left: 110px; top: 150px; width: 640px">'
         + headline("Is your tree big enough to tap?", 112, NAVY, chk="title") + '</div>'
         f'<div style="position: absolute; right: -90px; bottom: 210px; width: 720px; height: 720px; border-radius: 50%; overflow: hidden; '
         f'border: 16px solid #FFFFFF; box-shadow: 0 14px 40px rgba(0,0,0,.25)">'
         f'<img src="{data_uri(os.path.join(JIM, "trunk.jpg"))}" alt="A big maple trunk in a park" '
         f'style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%"></div>'
-        f'<svg aria-hidden="true" style="position: absolute; left: 56px; top: 700px" width="300" height="40" viewBox="0 0 960 40">{ruler}</svg>'
-        f'<div data-chk="sub" style="position: absolute; left: 56px; top: 770px; width: 360px; font-family: {DISPLAY}; font-weight: 700; '
+        f'<svg aria-hidden="true" style="position: absolute; left: 110px; top: 700px" width="300" height="40" viewBox="0 0 960 40">{ruler}</svg>'
+        f'<div data-chk="sub" style="position: absolute; left: 110px; top: 770px; width: 360px; font-family: {DISPLAY}; font-weight: 700; '
         f'font-size: 40px; line-height: 1.15; color: {NAVY}">Grab a string and a ruler.</div>'
         + handle(NAVY) + logo_badge(bg="#FFFFFF")
     )
@@ -71,8 +71,8 @@ def pancake08():
         f'<img src="{data_uri(os.path.join(BOOK, "book", "p1_pancakes.jpg"))}" alt="Maple syrup pouring onto pancakes with butter" '
         f'style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%">'
         f'<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 760px; background: linear-gradient(to top, rgba(20,10,5,.88), rgba(20,10,5,0))"></div>'
-        f'<div style="position: absolute; left: 56px; top: 60px">{tag("Label check", "rgba(255,255,255,.92)", M, 30)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; bottom: 210px">'
+        f'<div style="position: absolute; left: 110px; top: 60px">{tag("Label check", "rgba(255,255,255,.92)", M, 30)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 110px; bottom: 210px">'
         + headline("Is that <i>really</i><br>maple syrup?", 132, "#FFFFFF", chk="title", extra="; text-shadow: 0 3px 16px rgba(0,0,0,.4)")
         + '</div>' + handle("#FFFFFF") + logo_badge(bottom=40, size=130)
     )
@@ -84,7 +84,7 @@ def scav09():
     inner = (
         f'<img src="{data_uri(os.path.join(BOOK, "p6", "p6_12_2e190651.jpg"))}" alt="A big maple in orange and gold fall color" '
         f'style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%">'
-        f'<div data-chk="title" style="position: absolute; left: 56px; top: 64px; background: {CR}; border-radius: 24px; padding: 26px 34px 30px; '
+        f'<div data-chk="title" style="position: absolute; left: 110px; top: 64px; background: {CR}; border-radius: 24px; padding: 26px 34px 30px; '
         f'box-shadow: 0 8px 24px rgba(0,0,0,.25); transform: rotate(-2deg)">'
         f'<div style="font-family: {TYPE}; font-size: 28px; letter-spacing: .06em; text-transform: uppercase; color: {R}">Family game</div>'
         f'<div style="font-family: {DISPLAY}; font-weight: 800; font-size: 74px; line-height: .95; letter-spacing: -.02em; color: {M}">Maple<br>scavenger hunt</div></div>'
@@ -100,8 +100,8 @@ def bake10():
     import post10
     art = post10.cover_art()
     inner = (
-        f'<div style="position: absolute; left: 56px; top: 64px">{tag("Swap guide", M, CR, 30)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 200px; top: 150px">'
+        f'<div style="position: absolute; left: 110px; top: 64px">{tag("Swap guide", M, CR, 30)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 200px; top: 150px">'
         + headline("Bake with maple instead of sugar", 116, M, chk="title") + '</div>'
         f'<div style="position: absolute; left: 40px; top: 560px">{art}</div>'
         + handle(M) + logo_badge(bg=CR, top=40, size=130)
@@ -112,14 +112,14 @@ def bake10():
 # 5 - Ultimate kit, pine-green product layout (gift04)
 def gift04():
     inner = (
-        f'<div style="position: absolute; left: 56px; top: 64px">{tag("Holiday gift guide", G, PINE, 28)}</div>'
-        f'<div style="position: absolute; right: 56px; top: 64px">{tag("Order by Dec 21", CR, PINE, 28)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 160px; height: 560px; border-radius: 32px; overflow: hidden; background: #000">'
+        f'<div style="position: absolute; left: 110px; top: 64px">{tag("Holiday gift guide", G, PINE, 28)}</div>'
+        f'<div style="position: absolute; right: 110px; top: 64px">{tag("Order by Dec 21", CR, PINE, 28)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 160px; height: 560px; border-radius: 32px; overflow: hidden; background: #000">'
         f'<img src="{data_uri(P("crops", "g04.jpg"))}" alt="The Ultimate Maple Tapping Kit laid out: taps, tubing, filters, bottle and Guide book" '
         f'style="width: 100%; height: 100%; object-fit: contain"></div>'
-        f'<div style="position: absolute; left: 56px; right: 220px; top: 790px">'
+        f'<div style="position: absolute; left: 110px; right: 220px; top: 790px">'
         + headline("The gift for the DIYer who has everything", 92, CR, chk="title") + '</div>'
-        f'<div data-chk="price" style="position: absolute; left: 56px; top: 1130px; font-family: {DISPLAY}; font-weight: 800; font-size: 46px; color: {G}">'
+        f'<div data-chk="price" style="position: absolute; left: 110px; top: 1130px; font-family: {DISPLAY}; font-weight: 800; font-size: 46px; color: {G}">'
         f'Ultimate Kit · $179.99</div>'
         + logo_badge()
     )
@@ -129,14 +129,14 @@ def gift04():
 # 6 - Stocking stuffers, snowy white with red (gift05)
 def gift05():
     inner = (
-        f'<div style="position: absolute; left: 56px; top: 64px">{tag("Holiday gift guide", R, "#FFFFFF", 28)}</div>'
-        f'<div style="position: absolute; right: 56px; top: 64px">{tag("Order by Dec 21", PINE, "#FFFFFF", 28)}</div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 150px; height: 590px">'
+        f'<div style="position: absolute; left: 110px; top: 64px">{tag("Holiday gift guide", R, "#FFFFFF", 28)}</div>'
+        f'<div style="position: absolute; right: 110px; top: 64px">{tag("Order by Dec 21", PINE, "#FFFFFF", 28)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 150px; height: 590px">'
         f'<img src="{data_uri(P("crops", "g05.jpg"))}" alt="Glass maple leaf bottles, filters and recipe cards" '
         f'style="width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply"></div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 790px">'
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 790px">'
         + headline("Stocking stuffers for syrup lovers", 104, R, chk="title") + '</div>'
-        f'<div style="position: absolute; left: 56px; top: 1060px">{tag("All under $35", G, PINE, 34, "; font-weight: 700")}</div>'
+        f'<div style="position: absolute; left: 110px; top: 1060px">{tag("All under $35", G, PINE, 34, "; font-weight: 700")}</div>'
         + handle(PINE) + logo_badge(bg="#FFFFFF")
     )
     return rootdiv(SNOW, inner)
@@ -150,13 +150,13 @@ def gift06():
                      f'fill-opacity="{rnd.choice([.35, .5, .7])}"></circle>' for _ in range(90))
     inner = (
         f'<svg aria-hidden="true" style="position: absolute; inset: 0" width="1080" height="1350">{flakes}</svg>'
-        f'<div style="position: absolute; left: 56px; top: 64px">{tag("Holiday gift guide", CR, NAVY, 28)}</div>'
-        f'<div style="position: absolute; right: 56px; top: 64px">{tag("Order by Dec 21", G, NAVY, 28)}</div>'
+        f'<div style="position: absolute; left: 110px; top: 64px">{tag("Holiday gift guide", CR, NAVY, 28)}</div>'
+        f'<div style="position: absolute; right: 110px; top: 64px">{tag("Order by Dec 21", G, NAVY, 28)}</div>'
         f'<div style="position: absolute; left: 150px; top: 170px; width: 780px; background: #FFFFFF; padding: 22px 22px 70px; '
         f'transform: rotate(3deg); box-shadow: 0 16px 40px rgba(0,0,0,.45)">'
         f'<img src="{data_uri(P("crops", "g06.jpg"))}" alt="A hand fitting blue tubing through a white bucket lid at a maple" '
         f'style="width: 100%; height: 470px; object-fit: cover; display: block"></div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; top: 830px">'
+        f'<div style="position: absolute; left: 110px; right: 110px; top: 830px">'
         + headline('Give it in December.<br><span style="color: ' + G + '">Boil syrup by March.</span>', 100, "#FFFFFF", chk="title") + '</div>'
         + handle(CR) + logo_badge()
     )

@@ -19,11 +19,11 @@ J = lambda n: os.path.join(ROOT, "photos", "jim", "nov14", n)
 
 def product_cover(bg, fg, tag_txt, tag_bg, tag_fg, title, photo, alt, title_size=104, right_tag="Order by Dec 21", photo_bg="#FFFFFF"):
     return rootdiv(bg, (
-        f'<div style="position: absolute; left: 56px; top: 60px">{tag(tag_txt, tag_bg, tag_fg, 28)}</div>'
-        + (f'<div style="position: absolute; right: 56px; top: 60px">{tag(right_tag, CR, M, 28)}</div>' if right_tag else "")
-        + f'<div style="position: absolute; left: 56px; right: 56px; top: 150px; height: 600px; border-radius: 32px; background: {photo_bg}; '
+        f'<div style="position: absolute; left: 110px; top: 60px">{tag(tag_txt, tag_bg, tag_fg, 28)}</div>'
+        + (f'<div style="position: absolute; right: 110px; top: 60px">{tag(right_tag, CR, M, 28)}</div>' if right_tag else "")
+        + f'<div style="position: absolute; left: 110px; right: 110px; top: 150px; height: 600px; border-radius: 32px; background: {photo_bg}; '
           f'padding: 24px; box-sizing: border-box"><img src="{data_uri(photo)}" alt="{alt}" style="width: 100%; height: 100%; object-fit: contain; display: block"></div>'
-        + f'<div style="position: absolute; left: 56px; right: 200px; top: 800px">' + headline(title, title_size, fg, chk="title") + '</div>'
+        + f'<div style="position: absolute; left: 110px; right: 200px; top: 800px">' + headline(title, title_size, fg, chk="title") + '</div>'
         + handle(fg) + logo_badge(bg=CR, bottom=40, size=130)))
 
 
@@ -31,7 +31,7 @@ def photo_cover(photo, alt, small, title, pos="50% 50%"):
     return rootdiv("#222", (
         f'<img src="{data_uri(photo)}" alt="{alt}" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {pos}">'
         f'<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 760px; background: linear-gradient(to top, rgba(15,10,5,.85), rgba(15,10,5,0))"></div>'
-        f'<div style="position: absolute; left: 56px; right: 56px; bottom: 210px"><div style="margin-bottom: 18px">{tag(small, "rgba(255,255,255,.92)", M, 28)}</div>'
+        f'<div style="position: absolute; left: 110px; right: 110px; bottom: 210px"><div style="margin-bottom: 18px">{tag(small, "rgba(255,255,255,.92)", M, 28)}</div>'
         + headline(title, 112, "#FFFFFF", chk="title", extra="; text-shadow: 0 3px 16px rgba(0,0,0,.45)") + '</div>'
         + handle("#FFFFFF") + logo_badge(bottom=40, size=130)))
 
@@ -81,13 +81,13 @@ POSTS = [
       price="Kits from $34.97", q="What small business are you supporting today?", close="Shopping small is just the start."),
  dict(n=21, slug="stocking", date="2026-11-29",
       cover=lambda: rootdiv(SNOW, (
-          f'<div style="position: absolute; left: 56px; top: 60px">{tag("Stocking stuffers", R, "#FFFFFF", 28)}</div>'
-          f'<div style="position: absolute; right: 56px; top: 60px">{tag("Order by Dec 21", PINE, "#FFFFFF", 28)}</div>'
-          f'<div style="position: absolute; left: 56px; top: 150px; width: 470px; height: 620px; border-radius: 30px; background: #FFFFFF; padding: 20px; box-sizing: border-box">'
+          f'<div style="position: absolute; left: 110px; top: 60px">{tag("Stocking stuffers", R, "#FFFFFF", 28)}</div>'
+          f'<div style="position: absolute; right: 110px; top: 60px">{tag("Order by Dec 21", PINE, "#FFFFFF", 28)}</div>'
+          f'<div style="position: absolute; left: 110px; top: 150px; width: 470px; height: 620px; border-radius: 30px; background: #FFFFFF; padding: 20px; box-sizing: border-box">'
           f'<img src="{data_uri(PR("leaf_bottle_gold_cap.jpg"))}" alt="Glass maple-leaf syrup bottle with a gold cap" style="width: 100%; height: 100%; object-fit: contain"></div>'
-          f'<div style="position: absolute; right: 56px; top: 150px; width: 470px; height: 620px; border-radius: 30px; background: #FFFFFF; padding: 20px; box-sizing: border-box">'
+          f'<div style="position: absolute; right: 110px; top: 150px; width: 470px; height: 620px; border-radius: 30px; background: #FFFFFF; padding: 20px; box-sizing: border-box">'
           f'<img src="{data_uri(PR("pink_spiles.jpg"))}" alt="Ten pink maple tapping spiles" style="width: 100%; height: 100%; object-fit: contain"></div>'
-          f'<div style="position: absolute; left: 56px; right: 200px; top: 820px">' + headline("Stocking stuffers under $35", 104, R, chk="title") + '</div>'
+          f'<div style="position: absolute; left: 110px; right: 200px; top: 820px">' + headline("Stocking stuffers under $35", 104, R, chk="title") + '</div>'
           + handle(PINE) + logo_badge(bg=CR, bottom=40, size=130))),
       kicker="Small gifts, big fun", head="All under $35", photo=None,
       items=["Guide to Maple Tapping: $12.99", "A Kid’s Guide to Maple Tapping: $14.99", "Ten 5/16″ spiles, pink or white: $19.97",

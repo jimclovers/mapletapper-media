@@ -31,6 +31,25 @@ const path = require('path');
         const oy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top);
         if (ox > 1 && oy > 1) res.push('OVERLAP ' + els[i].dataset.chk + ' x ' + els[j].dataset.chk);
       }
+      // Safe zone: Facebook's multi-photo grid and the Instagram profile grid crop the sides of a 1080x1350 slide
+      // (up to ~90 px each side). Every line of text and the logo must sit 100+ px in from the left and right edges.
+      const SAFE = 100, W = R.width;
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      const bad = new Set();
+      while (walker.nextNode()) {
+        const n = walker.currentNode;
+        if (!n.textContent.trim()) continue;
+        const rg = document.createRange(); rg.selectNodeContents(n);
+        for (const b of rg.getClientRects()) {
+          if (b.width < 1) continue;
+          if (b.left - R.left < SAFE - 0.5 || R.left + W - b.right < SAFE - 0.5) { bad.add(n.textContent.trim().slice(0, 30)); break; }
+        }
+      }
+      for (const im of root.querySelectorAll('img[alt*="logo" i]')) {
+        const b = im.getBoundingClientRect();
+        if (b.left - R.left < SAFE - 0.5 || R.left + W - b.right < SAFE - 0.5) bad.add('LOGO');
+      }
+      for (const t of bad) res.push('SAFEZONE "' + t + '"');
       return res;
     });
     console.log(path.basename(f), issues.length ? issues.join(' | ') : 'ok');
