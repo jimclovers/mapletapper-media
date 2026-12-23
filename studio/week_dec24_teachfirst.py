@@ -57,9 +57,9 @@ BARE_WOODS = STOCKP("bucket_bare_woods_snow.jpg")
 GIRL_SNOW = STOCKP("girl_snowshoes_sap.jpg")
 TUBE_BUCKET = JIMP("canva/tube_bucket_snow.jpg")
 TUBE_TREE = JIMP("canva/tube_and_tree_snow.jpg")
-TUBE_TEE = JIMP("canva/tubing_tee_bark.jpg")
+TAP_CLOSE = JIMP("canva/tap_closeup_bark.jpg")
+# Jim, Dec 23: no tee fittings or tubing lines linking several taps (confusing for first-time tappers)
 KIDS_DRILL = JIMP("canva/kids_drilling_snow.jpg")
-BARE_TUBING = STOCKP("tubing_bare_woods_snow.jpg")
 # Jim, Dec 23: "we are selling the tubing now and not those blue buckets that attach to the tree" -> no hanging buckets
 
 
@@ -130,7 +130,7 @@ def a31v2():
                           "New tapper?", "Unwrapped a kit? Start here.", 104, bottom_title=True)
     s2 = inner(CR, M, "Three small jobs", "2 / 4", [
         headline(f'Do these<br><span style="color: {R}">before February.</span>', 92, M),
-        photo_box(TUBE_TEE, "Close-up of blue tubing and a tee fitting on maple bark", 330, "50% 50%"),
+        photo_box(KIDS_DRILL, "A grown-up drilling a tap hole in a big maple in the snow", 330, "40% 45%"),
         rows([("Find your maples", "Look for twigs and buds in matching pairs."),
               ("Measure the trunk", "At least 12″ across, 4½ feet up. That’s about 38″ around."),
               ("Gather the rest", "A drill with a 5/16″ bit, clean food-grade jugs or buckets, and a big pot.")], size=38, sub=30, gap=18),
@@ -157,14 +157,14 @@ def a33v2():
                           "Winter break", "Maple science you can do this week", 100, bottom_title=True)
     s2 = inner(CR, M, "Try it 1 · Outside", "2 / 5", [
         headline(f'Be a<br><span style="color: {R}">twig detective.</span>', 96, M),
-        photo_box(BARE_TUBING, "A maple trunk with blue tubing in bare winter woods with snow on the ground", 380, "50% 55%"),
+        photo_box(TUBE_BUCKET, "Blue tubing running from a tap into a white bucket at the base of a maple in the snow", 380, "30% 55%"),
         body("Walk the yard and look closely at the twigs. On a maple, twigs and buds grow in matching pairs, right across from each other.",
              35, M, "p1"),
         body("Only a few trees do this: maple, ash, dogwood and horse chestnut. How many can your kids find?", 31, M, "p2", "; font-weight: 600"),
         SP])
     s3 = inner(G, M, "Try it 2 · Outside", "3 / 5", [
         headline(f'Do some<br><span style="color: {R}">tree math.</span>', 96, M),
-        photo_box(TUBE_TEE, "Close-up of blue tubing and a tee fitting on maple bark", 360, "50% 50%"),
+        photo_box(TUBE_TREE, "A big maple trunk with a tap and blue tubing, snow behind", 360, "50% 45%"),
         rows([("Wrap a string around the trunk", "Hold it 4½ feet up, about as high as a grown-up’s chest."),
               ("Measure the string", "Then divide by 3.14. That’s how wide the tree is across."),
               ("12 inches or more?", "That maple is big enough to tap this spring!")], size=36, sub=29, gap=16),

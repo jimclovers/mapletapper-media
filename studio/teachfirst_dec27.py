@@ -35,7 +35,7 @@ JUG_BLUE = JIMP("milk_jug_tubing_blue.jpg")
 LONE_TREE = J("IMG_2638_tree_tall.jpg")
 BRANCHES = J("IMG_2643_branches_sky.jpg")
 # Winter photos (Jim, Dec 23: trees with no leaves)
-BARE_TUBING = "file://" + P("stock_canva", "tubing_bare_woods_snow.jpg")
+TAP_CLOSE = JIMP("canva/tap_closeup_bark.jpg")
 KIDS_DRILL = JIMP("canva/kids_drilling_snow.jpg")
 TUBE_TREE = JIMP("canva/tube_and_tree_snow.jpg")
 
@@ -58,7 +58,7 @@ def a32v2():
                           "New Year’s goal", "Your first tree, start to finish", 104, bottom_title=True)
     s2 = inner(CR, M, "Step 1 · Now", "2 / 6", [
         headline(f'Find your<br><span style="color: {R}">maple.</span>', 96, M),
-        photo_box(BARE_TUBING, "A maple trunk with blue tubing in bare winter woods with snow on the ground", 400, "50% 55%"),
+        photo_box(TAP_CLOSE, "Close-up of one maple tap with blue tubing on rough maple bark", 400, "30% 50%"),
         body("No leaves in winter? Look at the twigs. On a maple, twigs and buds grow in matching pairs, right across from each other.", 36, M, "p1"),
         body("Only a few trees do this: maple, ash, dogwood and horse chestnut. Check several twigs, since a broken one can fool you.",
              31, M, "p2", "; font-weight: 600"),
