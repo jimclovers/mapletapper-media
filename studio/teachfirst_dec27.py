@@ -37,6 +37,7 @@ BRANCHES = J("IMG_2643_branches_sky.jpg")
 # Winter photos (Jim, Dec 23: trees with no leaves)
 BARE_TUBING = "file://" + P("stock_canva", "tubing_bare_woods_snow.jpg")
 KIDS_DRILL = JIMP("canva/kids_drilling_snow.jpg")
+TUBE_TREE = JIMP("canva/tube_and_tree_snow.jpg")
 
 
 def soft_end(kicker, title, recap, kit_photo, kit_alt, kit_line, question):
@@ -64,7 +65,7 @@ def a32v2():
         SP])
     s3 = inner(G, M, "Step 2 · Now", "3 / 6", [
         headline(f'Measure<br><span style="color: {R}">the trunk.</span>', 96, M),
-        photo_box(KIDS_DRILL, "A grown-up and a child at a big maple trunk in the snow, getting ready to tap", 400, "45% 55%"),
+        photo_box(TUBE_TREE, "A big maple trunk with a tap and blue tubing, snow behind", 400, "50% 45%"),
         rows([("At least 12″ across", "Measure 4½ feet up. With a sewing tape, that’s about 38″ around."),
               ("One tap for 12 to 18″", "Start there, and save extra taps for bigger trees.")], size=38, sub=30, gap=18),
         SP])
