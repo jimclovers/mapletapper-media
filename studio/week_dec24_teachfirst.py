@@ -50,6 +50,13 @@ TRUNKS = J("IMG_2607_looking_up_trunks.jpg")
 KIT = P("products", "kit10_book.jpg")
 KIT_ALT = "Maple tapping kit with 10 taps, blue tubes, a filter and the Guide to Maple Tapping"
 KIDS_BOOK = P("products", "kids_guide_cover_hi.jpg")
+# Winter photos (Jim, Dec 23: "I need some images of the trees with no leaves... this looks like fall")
+STOCKP = lambda n: "file://" + P("stock_canva", n)
+OPEN_MAPLE = STOCKP("open_maple_buckets_bare.jpg")
+BARE_WOODS = STOCKP("bucket_bare_woods_snow.jpg")
+GIRL_SNOW = STOCKP("girl_snowshoes_sap.jpg")
+TUBE_BUCKET = JIMP("canva/tube_bucket_snow.jpg")
+TUBE_TREE = JIMP("canva/tube_and_tree_snow.jpg")
 
 
 def soft_end(kicker, page, title, recap, photo, alt, line, question):
@@ -115,11 +122,11 @@ def sweet():
 # ---------------------------------------------------------------- Sat Dec 26: Almanac 31 v2, unwrapped a kit
 def a31v2():
     ln.WEEKS = 10
-    s1 = full_photo_cover(31, LONE_TREE, "A big round maple standing alone on a lawn under a blue sky", "50% 40%",
+    s1 = full_photo_cover(31, OPEN_MAPLE, "A big bare maple in winter with two blue sap buckets on its trunk", "50% 55%",
                           "New tapper?", "Unwrapped a kit? Start here.", 104, bottom_title=True)
     s2 = inner(CR, M, "Three small jobs", "2 / 4", [
         headline(f'Do these<br><span style="color: {R}">before February.</span>', 92, M),
-        photo_box(BRANCHES, "Looking up into maple branches against a blue sky", 330, "50% 45%"),
+        photo_box(TUBE_BUCKET, "Blue tubing running from a tap into a white bucket at the base of a maple in the snow", 330, "50% 55%"),
         rows([("Find your maples", "Look for twigs and buds in matching pairs."),
               ("Measure the trunk", "At least 12″ across, 4½ feet up. That’s about 38″ around."),
               ("Gather the rest", "A drill with a 5/16″ bit, clean food-grade jugs or buckets, and a big pot.")], size=38, sub=30, gap=18),
@@ -142,18 +149,18 @@ def a31v2():
 # ---------------------------------------------------------------- Wed Dec 30: Almanac 33 v2, maple science for winter break
 def a33v2():
     ln.WEEKS = 9
-    s1 = full_photo_cover(33, TREE_WIDE, "A big round maple on a lawn under a blue sky", "50% 50%",
+    s1 = full_photo_cover(33, GIRL_SNOW, "A girl in a pink coat and snowshoes tips up a sap bucket beside a maple in the snowy woods", "50% 40%",
                           "Winter break", "Maple science you can do this week", 100, bottom_title=True)
     s2 = inner(CR, M, "Try it 1 · Outside", "2 / 5", [
         headline(f'Be a<br><span style="color: {R}">twig detective.</span>', 96, M),
-        photo_box(BRANCHES, "Looking up into maple branches against a blue sky", 380, "50% 45%"),
+        photo_box(BARE_WOODS, "A blue sap bucket on a maple in bare winter woods with snow on the ground", 380, "50% 50%"),
         body("Walk the yard and look closely at the twigs. On a maple, twigs and buds grow in matching pairs, right across from each other.",
              35, M, "p1"),
         body("Only a few trees do this: maple, ash, dogwood and horse chestnut. How many can your kids find?", 31, M, "p2", "; font-weight: 600"),
         SP])
     s3 = inner(G, M, "Try it 2 · Outside", "3 / 5", [
         headline(f'Do some<br><span style="color: {R}">tree math.</span>', 96, M),
-        photo_box(PLATES, "Close-up of maple bark with long plates", 360, "50% 50%"),
+        photo_box(TUBE_TREE, "Close-up of maple bark with a tap and blue tubing, snow behind", 360, "50% 45%"),
         rows([("Wrap a string around the trunk", "Hold it 4½ feet up, about as high as a grown-up’s chest."),
               ("Measure the string", "Then divide by 3.14. That’s how wide the tree is across."),
               ("12 inches or more?", "That maple is big enough to tap this spring!")], size=36, sub=29, gap=16),
